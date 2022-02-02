@@ -3,7 +3,7 @@
 | --- | --- | --- |
 | Feb 1 2022 | 6:00pm CST |  50 Min
 
-Goals of the meeting:
+## Goals of the meeting:
 * Introductions (+ Preferred area of development or area of experience from Soft Eng 1)
 Every person working full-stack. 
 * Technologies (Discuss DBMS options in particular)  
@@ -28,11 +28,11 @@ User roles
 Comments (markdown in comments)
 Book Submitting
 
-Further out goals:
+## Further out goals:
 * User Stories  
 * Project Vision  
 
-Misc (anything that comes up in the 'else' category):
+## Misc (anything that comes up in the 'else' category):
 careful about educational text 
 
 # Week 3
