@@ -4,33 +4,33 @@
 | Feb 1 2022 | 6:00pm CST |  50 Min
 
 ## Goals of the meeting:
-* Introductions (+ Preferred area of development or area of experience from Soft Eng 1)
+### Introductions(+ Preferred area of development or area of experience from Soft Eng 1)  
 Every person working full-stack. 
-* Technologies (Discuss DBMS options in particular)  
-Vue,  
-Java Spring,  
-MySQL  
-* Feature ideation 
-Comments (Essay)
-Tags 
-rating on books as they pertain to genres 
-Spoiler tags (maybe markdown in comments)
-Anonymous (We'll try to do this)
- -> optionally make an account (guest account)
-Overall ratings
-Link to amazon page
- -> maybe manually approved link to seller.
-User roles (Author accounts, Ratings on reviewers, then highlight high quality reviewers.)
+### Technologies (Discuss DBMS options in particular)  
+Vue, because it's marked as an easy framework, and some of us have experience with it.  
+Java Spring, because everyone has some experience with Java.
+MySQL, because everyone has at least a passing familiarity with SQL.
+### Feature ideation 
+1. Comments (Essay)
+1. Tags 
+1. rating on books as they pertain to genres 
+1. Spoiler tags (maybe markdown in comments)
+1. Anonymous (We'll try to do this)  
+  -> optionally make an account (guest account)
+1. Overall ratings
+1. Link to amazon page  
+  -> maybe manually approved link to seller.
+1. User roles (Author accounts, Ratings on reviewers, then highlight high quality reviewers.)
 
-* Core Features  
-Anonymous book review site 
-User roles
-Comments (markdown in comments)
-Book Submitting
+### Core Features
+Anonymous book review site  
+User roles  
+Comments (markdown in comments)  
+Book Submitting  
 
 ## Further out goals:
-* User Stories  
-* Project Vision  
+* **User Stories**  
+* **Project Vision** 
 
 ## Misc (anything that comes up in the 'else' category):
 careful about educational text 
