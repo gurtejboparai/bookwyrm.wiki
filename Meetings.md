@@ -34,3 +34,8 @@ Further out goals:
 
 Misc (anything that comes up in the 'else' category):
 careful about educational text 
+
+# Week 3
+| Date | Start | Length 
+| --- | --- | --- |
+| Feb 3 2022 | 5:00pm CST |
