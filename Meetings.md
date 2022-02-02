@@ -4,9 +4,11 @@
 | Feb 1 2022 | 6:00pm CST |  50 Min
 
 ## Goals of the meeting:
-### Introductions(+ Preferred area of development or area of experience from Soft Eng 1)  
+### Introductions  
+(+ Preferred area of development or area of experience from Soft Eng 1)  
 Every person working full-stack. 
-### Technologies (Discuss DBMS options in particular)  
+### Technologies  
+(Discuss DBMS options in particular)  
 Vue, because it's marked as an easy framework, and some of us have experience with it.  
 Java Spring, because everyone has some experience with Java.
 MySQL, because everyone has at least a passing familiarity with SQL.
@@ -32,8 +34,8 @@ Book Submitting
 * **User Stories**  
 * **Project Vision** 
 
-## Misc (anything that comes up in the 'else' category):
-careful about educational text 
+## Misc:
+Careful about educational text 
 
 # Week 3
 | Date | Start | Length 
