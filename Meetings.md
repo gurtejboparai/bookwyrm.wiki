@@ -9,9 +9,9 @@
 Every person working full-stack. 
 ### Technologies  
 (Discuss DBMS options in particular)  
-Vue, because it's marked as an easy framework, and some of us have experience with it.  
-Java Spring, because everyone has some experience with Java.
-MySQL, because everyone has at least a passing familiarity with SQL.
+**Vue**, because it's marked as an easy framework, and some of us have experience with it.  
+**Java Spring**, because everyone has some experience with Java.
+**MySQL**, because everyone has at least a passing familiarity with SQL.
 ### Feature ideation 
 1. Comments (Essay)
 1. Tags 
