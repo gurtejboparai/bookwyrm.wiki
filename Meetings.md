@@ -45,8 +45,8 @@ Careful about educational text
 ## Goals of the meeting:
 * Review criteria for first sprint
 
-Most of the first sprint stuff is done. 
-We are going to wait until after the TA meeting to discuss project vision and user stories.
-Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**
+Most of the first sprint stuff is done.   
+We are going to wait until after the TA meeting to discuss project vision and user stories.  
+Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**  
 
 
