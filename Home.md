@@ -11,5 +11,7 @@ Book reviewing site!
 | Long Vu | louismacvux | vuml@myumanitoba.ca
 
 ## Meeting Times:
-||
-||
+|Weekday|Time
+|--|--
+|Tuesday|6pm
+|Thursday|5pm
