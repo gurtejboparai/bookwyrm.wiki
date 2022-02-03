@@ -43,5 +43,10 @@ Careful about educational text
 | Feb 3 2022 | 5:00pm CST |
 
 ## Goals of the meeting:
-* **User Stories** 
-* **Project Vision** 
+* Review criteria for first sprint
+
+Most of the first sprint stuff is done. 
+We are going to wait until after the TA meeting to discuss project vision and user stories.
+Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**
+
+
