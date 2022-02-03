@@ -41,3 +41,7 @@ Careful about educational text
 | Date | Start | Length 
 | --- | --- | --- |
 | Feb 3 2022 | 5:00pm CST |
+
+## Goals of the meeting:
+* **User Stories** 
+* **Project Vision** 
