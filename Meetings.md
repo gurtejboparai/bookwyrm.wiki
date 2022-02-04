@@ -1,4 +1,4 @@
-# Week 2
+# Week 2 Tues
 | Date | Start | Length 
 | --- | --- | --- |
 | Feb 1 2022 | 6:00pm CST |  50 Min
@@ -37,10 +37,10 @@ Book Submitting
 ## Misc:
 Careful about educational text 
 
-# Week 3
+# Week 2 Thurs
 | Date | Start | Length 
 | --- | --- | --- |
-| Feb 3 2022 | 5:00pm CST |
+| Feb 3 2022 | 5:00pm CST | 30 Min
 
 ## Goals of the meeting:
 * Review criteria for first sprint
@@ -48,5 +48,10 @@ Careful about educational text
 Most of the first sprint stuff is done.   
 We are going to wait until after the TA meeting to discuss project vision and user stories.  
 Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**  
+
+# Week 3 TA Meeting
+| Date | Start | Length 
+| --- | --- | --- |
+| Feb 4 2022 | 9 AM CST |
 
 
