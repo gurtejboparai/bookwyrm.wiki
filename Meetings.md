@@ -54,4 +54,9 @@ Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**
 | --- | --- | --- |
 | Feb 4 2022 | 9 AM CST |
 
+Consider what we will do on each sprint  
+Mongo DB to enable comments   
+Consider:  
+1. Book club events 
+
 
