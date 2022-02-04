@@ -52,7 +52,7 @@ Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**
 # Week 3 TA Meeting
 | Date | Start | Length 
 | --- | --- | --- |
-| Feb 4 2022 | 9 AM CST |
+| Feb 4 2022 | 9 AM CST | 15 Min
 
 Consider what we will do on each sprint  
 Mongo DB to enable comments   
