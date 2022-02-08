@@ -80,14 +80,14 @@ Consider:
 - Comments (markdown in comments)  
 - Book Submitting  
 ### Stories
-### Sub-Stories
+### Sub-Stories (Dev stories)
 ## Vision statement
-### Who
-### What
-### When
-### Where 
-### Why
-### How
+### Who is it for
+### What is its purpose
+### When would someone use it (Not sure if this one is necessary)
+### Where is it available 
+### Why is it a product
+### How does it serve it's purpose
 ## Performance Metric
 ### API details
 ## Misc  
