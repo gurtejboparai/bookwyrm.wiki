@@ -75,6 +75,10 @@ Consider:
 
 ## User Stories
 ### Feature List for Reference
+- Anonymous book review site  
+- User roles  
+- Comments (markdown in comments)  
+- Book Submitting  
 ### Stories
 ### Sub-Stories
 ## Vision statement
