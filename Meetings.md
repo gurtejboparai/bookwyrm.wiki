@@ -1,3 +1,4 @@
+---
 # Week 2 Tues
 | Date | Start | Length 
 | --- | --- | --- |
@@ -37,6 +38,7 @@ Book Submitting
 ## Misc:
 Careful about educational text 
 
+---
 # Week 2 Thurs
 | Date | Start | Length 
 | --- | --- | --- |
@@ -49,7 +51,8 @@ Most of the first sprint stuff is done.
 We are going to wait until after the TA meeting to discuss project vision and user stories.  
 Regular meetings on **Tuesday 6PM** and **Thursday 5PM.**  
 
-# Week 3 TA Meeting
+---
+# Week 2 TA Meeting
 | Date | Start | Length 
 | --- | --- | --- |
 | Feb 4 2022 | 9 AM CST | 15 Min
@@ -58,5 +61,31 @@ Consider what we will do on each sprint
 Mongo DB to enable comments   
 Consider:  
 1. Book club events 
+
+---
+# Week 3 Tues
+| Date | Start | Length 
+| --- | --- | --- |
+| Feb 8 2022 | 6 PM CST | ~30-45 Min
+
+## Meeting goals:  
+1. Generate user stories. (not sure how many yet)  
+2. Create vision statement.  
+3. Settle on a metric for performance, even if it's kinda phony.
+
+## User Stories
+### Feature List for Reference
+### Stories
+### Sub-Stories
+## Vision statement
+### Who
+### What
+### When
+### Where 
+### Why
+### How
+## Performance Metric
+### API details
+## Misc  
 
 
