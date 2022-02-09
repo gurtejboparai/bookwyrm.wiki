@@ -75,11 +75,24 @@ Consider:
 
 ## User Stories
 ### Feature List for Reference
-- Anonymous book review site  
+- Anonymous book reviews  
 - User roles  
 - Comments (markdown in comments)  
 - Book Submitting  
 ### Stories
+- I as a user, Would like to read reviews for a book.
+- I as a user, Would like to read comment for a review.
+- I as a user, Would like to post a review for a book with an User ID
+- I as a user, Would like to post a review for a book without a User ID
+- I as a user, Would like to post a review for a book with an User ID anonymously
+- I as a user, Would like to post a comment for a review with an User ID
+- I as a user, Would like to post a comment for a review with an User ID
+- I as a user, Would like to post an upvote/downvote on reviews.
+- I as a user, Would like to be able to rate a book
+- I as a user, Would like to be able to rate a book as a specific genre  
+- I as an author, would like to be able to set an official description for a book.
+- I as an author, would like to be able to set an official genre for a book.
+
 ### Sub-Stories (Dev stories)
 ## Vision statement
 ### Who is it for
@@ -90,6 +103,9 @@ Consider:
 ### How does it serve it's purpose
 ## Performance Metric
 ### API details
+https://developers.google.com/books/docs/v1/using#intro  
+10 requests per second
+
 ## Misc  
 
 
