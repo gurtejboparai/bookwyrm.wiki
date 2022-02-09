@@ -67,7 +67,7 @@ Consider:
 # Week 3 Tues
 | Date | Start | Length 
 | --- | --- | --- |
-| Feb 8 2022 | 6 PM CST | 55 Min
+| Feb 8 2022 | 6 PM CST | 65 Min
 
 ## Meeting goals:  
 1. Generate user stories. (not sure how many yet)  
@@ -81,68 +81,66 @@ Consider:
 - Comments (markdown in comments)  
 - Book Submitting  
 ### Stories
-#### read review
-- I as a user, Would like to read reviews for a book.
-#### read comment
-- I as a user, Would like to read comment for a review.
+#### As a user, I need to read reviews for a book.  
+#### As a user, I need to read comments for a review.  
+#### As a user, I need to create reviews for a book.
+- As a user, I need to be able to post a review for a book with an User ID
+- As a user, I need to be able to post a review for a book without a User ID
+- As a user, I need to be able to post a review for a book with an User ID anonymously 
+- As a user, I need to be able to submit.
+- As a user, I need to be able to autofill the submit form using ISBN. 
 
-#### create review
-- I as a user, Would like to post a review for a book with an User ID
-- I as a user, Would like to post a review for a book without a User ID
-- I as a user, Would like to post a review for a book with an User ID anonymously 
-- I as a user, Would like to be able to submit.
-- I as a user, Would like to be able to autofill the submit form using ISBN. 
+#### As a user, I need to create comments for a review.
+- As a user, I need to be able to post a comment for a review with an User ID
+- As a user, I need to be able to post a comment for a review without a User ID
+- As a user, I need to be able to post a comment for a review with an User ID anonymously
+- As a user, I need to be able to post a review using spoiler tags.
 
-#### create comment
-- I as a user, Would like to post a comment for a review with an User ID
-- I as a user, Would like to post a comment for a review without a User ID
-- I as a user, Would like to post a comment for a review with an User ID anonymously
-- I as a user, Would like to post a review with spoiler tags.
+#### As a user, I need to be able to submit upvotes & downvotes on reviews.
 
-- I as a user, Would like to post an upvote/downvote on reviews.
+#### As a user, I need to be able to create a rating for a book
+- As a user, I need to be able to generally rate a book.
+- As a user, I need to be able to rate a book as a specific genre.
 
-#### Create a rating 
-- I as a user, Would like to be able to rate a book
-- I as a user, Would like to be able to rate a book as a specific genre
+#### As a user, I need to be able to search for book.
 
-#### Search for book
-- I as a user, Would like to be able to search for book.
+#### As an author, I need to have special actions related to my books.
+- As an author, would like to be able to set an official description for a book.
+- As an author, would like to be able to set an official genre for a book.
 
-#### Role specific actions
-- I as an author, would like to be able to set an official description for a book.
-- I as an author, would like to be able to set an official genre for a book.
-- I as a professional journalist, would like a tag next to my name on my reviews.
-- I as a professional journalist, would like my reviews to be displayed first.
+#### As a professional journalist, I need to have review highlighting 
+- As a professional journalist, I need to have a tag next to my name on my reviews.
+- As a professional journalist, I need to have my reviews displayed first.
 
 ## Vision statement
 ### Who is it for
-People who like reading - readers - book enthusiasts (to find new books)
-Authors who want honest opinion  
-Professional journalists who want to review guilty pleasures.  
+- People who like reading - readers - book enthusiasts (to find new books)  
+- Authors who want honest opinion  
+- Professional journalists who want to review guilty pleasures.  
 ### What is its purpose
-Write reviews  
-Share honest opinions 
-Discover new books
-Discover opinions on mainstream books
+- Write reviews  
+- Share honest opinions  
+- Discover new books  
+- Discover opinions on mainstream books  
 ### When would someone use it (Not sure if this one is necessary)
-When you want to find a new book
-Author want to find out how their book is doing
-Help inform purchasing decisions
-When people want to share opinion
-When people want to share hot takes
+- When you want to find a new book  
+- Author want to find out how their book is doing  
+- Help inform purchasing decisions  
+- When people want to share opinion  
+- When people want to share hot takes  
 ### Where is it available 
-Online.
-Desktop browser, no commitment to phones .... Yet
+- Online.  
+- Desktop browser, no commitment to phones .... Yet  
 ### Why is it a product
-Give a place to find honest opinions and discover books by genre.
-A place to go to write a review for a book not as a product but as a story. 
-Review independently from mainstream opinions.  
-### How does it serve it's purpose
-By Offering an anonymous way to post opinions on books.
+- Give a place to find honest opinions and discover books by genre.  
+- A place to go to write a review for a book not as a product but as a story.   
+- Review independently from mainstream opinions.   
+### How does it serve it's purpose  
+- By Offering an anonymous way to post opinions on books.  
 ## Performance Metric
+- 10 requests per second
 ### API details
 https://developers.google.com/books/docs/v1/using#intro  
-10 requests per second
 
 ## Misc  
 Future feature:
