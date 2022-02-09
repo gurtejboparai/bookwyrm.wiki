@@ -25,6 +25,7 @@ Every person working full-stack.
   -> maybe manually approved link to seller.
 1. User roles (Author accounts, Ratings on reviewers, then highlight high quality reviewers.)
 
+
 ### Core Features
 Anonymous book review site  
 User roles  
@@ -66,7 +67,7 @@ Consider:
 # Week 3 Tues
 | Date | Start | Length 
 | --- | --- | --- |
-| Feb 8 2022 | 6 PM CST | ~30-45 Min
+| Feb 8 2022 | 6 PM CST | 55 Min
 
 ## Meeting goals:  
 1. Generate user stories. (not sure how many yet)  
@@ -80,32 +81,73 @@ Consider:
 - Comments (markdown in comments)  
 - Book Submitting  
 ### Stories
+#### read review
 - I as a user, Would like to read reviews for a book.
+#### read comment
 - I as a user, Would like to read comment for a review.
+
+#### create review
 - I as a user, Would like to post a review for a book with an User ID
 - I as a user, Would like to post a review for a book without a User ID
-- I as a user, Would like to post a review for a book with an User ID anonymously
+- I as a user, Would like to post a review for a book with an User ID anonymously 
+- I as a user, Would like to be able to submit.
+- I as a user, Would like to be able to autofill the submit form using ISBN. 
+
+#### create comment
 - I as a user, Would like to post a comment for a review with an User ID
-- I as a user, Would like to post a comment for a review with an User ID
+- I as a user, Would like to post a comment for a review without a User ID
+- I as a user, Would like to post a comment for a review with an User ID anonymously
+- I as a user, Would like to post a review with spoiler tags.
+
 - I as a user, Would like to post an upvote/downvote on reviews.
+
+#### Create a rating 
 - I as a user, Would like to be able to rate a book
-- I as a user, Would like to be able to rate a book as a specific genre  
+- I as a user, Would like to be able to rate a book as a specific genre
+
+#### Search for book
+- I as a user, Would like to be able to search for book.
+
+#### Role specific actions
 - I as an author, would like to be able to set an official description for a book.
 - I as an author, would like to be able to set an official genre for a book.
+- I as a professional journalist, would like a tag next to my name on my reviews.
+- I as a professional journalist, would like my reviews to be displayed first.
 
-### Sub-Stories (Dev stories)
 ## Vision statement
 ### Who is it for
+People who like reading - readers - book enthusiasts (to find new books)
+Authors who want honest opinion  
+Professional journalists who want to review guilty pleasures.  
 ### What is its purpose
+Write reviews  
+Share honest opinions 
+Discover new books
+Discover opinions on mainstream books
 ### When would someone use it (Not sure if this one is necessary)
+When you want to find a new book
+Author want to find out how their book is doing
+Help inform purchasing decisions
+When people want to share opinion
+When people want to share hot takes
 ### Where is it available 
+Online.
+Desktop browser, no commitment to phones .... Yet
 ### Why is it a product
+Give a place to find honest opinions and discover books by genre.
+A place to go to write a review for a book not as a product but as a story. 
+Review independently from mainstream opinions.  
 ### How does it serve it's purpose
+By Offering an anonymous way to post opinions on books.
 ## Performance Metric
 ### API details
 https://developers.google.com/books/docs/v1/using#intro  
 10 requests per second
 
 ## Misc  
-
+Future feature:
+- Recommendations based on similar book reviews
+- Homepage with top reviewed based on genre
+- General top ratings 
+https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/edit?usp=sharing
 
