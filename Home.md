@@ -1,5 +1,5 @@
 # BookWyrm
-BookWyrm is a web application for reading and writing reviews for books. Users will be able to write reviews for books already in the database and submit books that have not had an entry made. 
+BookWyrm is a web application for reading and writing reviews for books. Users will be able to write reviews for books already in the database and submit books that have not had an entry made. Additionally, users will have the ability to use a rating system that will attempt to address the nuances of literature that aren't covered in most ratings systems. All of these features will have the option to be done anonymously so that users can give their honest opinion without the fear of backlash from those who take their favorite literary works too seriously.
 
 ## Team Members
 
