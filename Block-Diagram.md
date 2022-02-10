@@ -1,0 +1,1 @@
+![](https://github.com/louismacvux/bookwyrm/blob/main/img/ArchitectureBlockDiagram.png)
