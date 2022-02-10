@@ -149,3 +149,22 @@ Future feature:
 - General top ratings 
 https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/edit?usp=sharing
 
+---
+# Week 3 Thurs
+| Date | Start | Length 
+| --- | --- | --- |
+| Feb 10 2022 | 5 PM CST | ~ Min
+
+## Meeting goals:
+- Review sprint 1 and proposal to find anything that we missed.
+
+## sprint 1:
+- Setup milestones
+- Finish adding user stories as issues
+- Add story points to user stories
+- Add approximated difficulties to user stories
+- Assigning user stories to people
+
+## Proposal:
+- Double check 
+
