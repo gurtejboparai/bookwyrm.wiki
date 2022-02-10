@@ -1,5 +1,5 @@
 # BookWyrm
-Book reviewing site!
+BookWyrm is a web application for reading and writing reviews for books. Users will be able to write reviews for books already in the database and submit books that have not had an entry made. 
 
 ## Team Members
 
