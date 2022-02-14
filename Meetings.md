@@ -153,7 +153,7 @@ https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/
 # Week 3 Thurs
 | Date | Start | Length 
 | --- | --- | --- |
-| Feb 10 2022 | 5 PM CST | ~ Min
+| Feb 10 2022 | 5 PM CST | 65 Min
 
 ## Meeting goals:
 - Review sprint 1 and proposal to find anything that we missed.
@@ -167,4 +167,20 @@ https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/
 
 ## Proposal:
 - Double check 
+
+
+---
+# Week 4 Monday
+| Date | Start | Length 
+| --- | --- | --- |
+| Feb 14 2022 | 5 PM CST | 35 Min
+
+Meeting goals:
+Presentation
+- Single presenter
+- Edit notes then post later tonight.
+- Submit after peer review.
+
+
+
 
