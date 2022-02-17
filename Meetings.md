@@ -182,5 +182,27 @@ Presentation
 - Submit after peer review.
 
 
+---
+# Week 4 Thursday
+| Date | Start | Length 
+|---|---|---|
+|Feb 17 2022| 5 PM CST | ~min
+
+
+#### Meeting goals:
+- Dev tasks
+- Assigning work
+- Standards 
+
+Branch off main and pull back into main
+
+Feature 1: 
+Book submitting 
+Book Reviews
+
+
+
+
+
 
 
