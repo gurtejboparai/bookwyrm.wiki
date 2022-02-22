@@ -200,6 +200,18 @@ Feature 1:
 Book submitting 
 Book Reviews
 
+---
+# Week 5 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Feb 22 2022| 5 PM CST | ~min
+
+
+#### Meeting goals:
+- Continuous integration (Jenkins or equivalent)
+- deployment environment setup (AWS or equivalent)
+- System setup update (what can we work on now)
+- testing plan via template on thursday or next week
 
 
 
