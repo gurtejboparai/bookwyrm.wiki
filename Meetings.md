@@ -74,7 +74,7 @@ Consider:
 2. Create vision statement.  
 3. Settle on a metric for performance, even if it's kinda phony.
 
-## User Stories
+### User Stories
 ### Feature List for Reference
 - Anonymous book reviews  
 - User roles  
@@ -112,7 +112,7 @@ As a professional journalist, I need to have review highlighting
 - As a professional journalist, I need to have a tag next to my name on my reviews.
 - As a professional journalist, I need to have my reviews displayed first.
 
-## Vision statement
+### Vision statement
 **Who is it for**  
 - People who like reading - readers - book enthusiasts (to find new books)  
 - Authors who want honest opinion  
@@ -137,12 +137,12 @@ As a professional journalist, I need to have review highlighting
 - Review independently from mainstream opinions.   
 **How does it serve it's purpose**  
 - By Offering an anonymous way to post opinions on books.  
-## Performance Metric
+### Performance Metric
 - 10 requests per second
 ### API details
 https://developers.google.com/books/docs/v1/using#intro  
 
-## Misc  
+### Misc  
 Future feature:
 - Recommendations based on similar book reviews
 - Homepage with top reviewed based on genre
@@ -158,14 +158,14 @@ https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/
 ## Meeting goals:
 - Review sprint 1 and proposal to find anything that we missed.
 
-## sprint 1:
+sprint 1:
 - Setup milestones
 - Finish adding user stories as issues
 - Add story points to user stories
 - Add approximated difficulties to user stories
 - Assigning user stories to people
 
-## Proposal:
+Proposal:
 - Double check 
 
 
@@ -175,7 +175,7 @@ https://docs.google.com/document/d/1vclCp0c5-iWobSbIVXaWmLY_4VwgUSx3tfHnuqbQrdk/
 | --- | --- | --- |
 | Feb 14 2022 | 5 PM CST | 35 Min
 
-Meeting goals:
+## Meeting goals:
 Presentation
 - Single presenter
 - Edit notes then post later tonight.
@@ -189,7 +189,7 @@ Presentation
 |Feb 17 2022| 5 PM CST | ~min
 
 
-#### Meeting goals:
+## Meeting goals:
 - Dev tasks
 - Assigning work
 - Standards 
@@ -207,7 +207,7 @@ Book Reviews
 |Feb 22 2022| 6 PM CST | ~min
 
 
-#### Meeting goals:  
+## Meeting goals:  
 - Assign someone to look into Continuous integration (Jenkins or equivalent) 
 - Assign someone to look into deployment environment setup (AWS or equivalent) (This feels like it goes hand in hand with the previous task)  
 - System setup update (what can we work on now?)  
