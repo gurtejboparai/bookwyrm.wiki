@@ -218,6 +218,7 @@ Luke's absent contribution:
 - Vue is fully operational and runs successfully. If anyone would like a hand with their setup, let me know.
 - For the last point, just keep a look out for good places to test as you write them.
 
+Things discussed during the meeting:
 - Gurtej will look into the CI and deployment environment.
 - Antony will make a doc file for the testing plan so that everyone can contribute.
 - Tasks to do next: class diagram, anonymous posting, write reviews and rate books (2 core features 50%). 
