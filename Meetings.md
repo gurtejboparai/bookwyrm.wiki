@@ -186,7 +186,7 @@ Presentation
 # Week 4 Thursday
 | Date | Start | Length 
 |---|---|---|
-|Feb 17 2022| 5 PM CST | ~min
+|Feb 17 2022| 5 PM CST | 50 Min
 
 
 ## Meeting goals:
@@ -204,19 +204,26 @@ Book Reviews
 # Week 5 Tuesday
 | Date | Start | Length 
 |---|---|---|
-|Feb 22 2022| 6 PM CST | ~min
+|Feb 22 2022| 6 PM CST | 60 Min
 
 
 ## Meeting goals:  
 - Assign someone to look into Continuous integration (Jenkins or equivalent) 
 - Assign someone to look into deployment environment setup (AWS or equivalent) (This feels like it goes hand in hand with the previous task)  
 - System setup update (what can we work on now?)  
-- testing plan via template on thursday or next week.
+- testing plan via template on Thursday or next week.
 
 Luke's absent contribution:
 - I can look into the CI stuff if no-one else wants to, the same goes for the cloud environment setup.
 - Vue is fully operational and runs successfully. If anyone would like a hand with their setup, let me know.
 - For the last point, just keep a look out for good places to test as you write them.
+
+Gurtej will look into the CI and deployment environment.
+Antony will make a doc file for the testing plan so that everyone can contribute.
+Tasks to do next: class diagram, anonymous posting, write reviews and rate books (2 core features 50%). 
+Posting as guests should be a low priority task.
+We will focus on posting anonymously with an account as a high priority.
+Gurtej and Long tested the backend on their PCs.
 
 
 
