@@ -218,12 +218,12 @@ Luke's absent contribution:
 - Vue is fully operational and runs successfully. If anyone would like a hand with their setup, let me know.
 - For the last point, just keep a look out for good places to test as you write them.
 
-Gurtej will look into the CI and deployment environment.
-Antony will make a doc file for the testing plan so that everyone can contribute.
-Tasks to do next: class diagram, anonymous posting, write reviews and rate books (2 core features 50%). 
-Posting as guests should be a low priority task.
-We will focus on posting anonymously with an account as a high priority.
-Gurtej and Long tested the backend on their PCs.
+- Gurtej will look into the CI and deployment environment.
+- Antony will make a doc file for the testing plan so that everyone can contribute.
+- Tasks to do next: class diagram, anonymous posting, write reviews and rate books (2 core features 50%). 
+- Posting as guests should be a low priority task.
+- We will focus on posting anonymously with an account as a high priority.
+- Gurtej and Long tested the backend on their PCs.
 
 
 
