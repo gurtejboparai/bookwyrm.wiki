@@ -247,27 +247,27 @@ Jenkins: http://35.183.21.29:8080/job/BookWyrm/1/
 default pass: changeme  
 
 Class diagram review :  
-Explicit ID  
-Name of author on book  
-rename name to title for review  
+Explicit ID   
+Name of author on book   
+rename name to title for review   
 date on reviews and comments. (maybe on books as well)  
 
-Included features for this sprint:
-Reviews
-Anonymous posting
-( Ratings + comments )
+Included features for this sprint:  
+Reviews  
+Anonymous posting  
+( Ratings + comments )  
 
 user/luke/#22
-branch off main, make change, pull back into main.
+branch off main, make change, pull back into main.  
 
-git fetch
-git pull origin main
-[fix issues]
-open pull request 
+git fetch  
+git pull origin main  
+[fix issues]  
+open pull request   
 
-user/[username]/[issue num]
+user/[username]/[issue num]  
 
-#[issue num] summary of commit
+#[issue num] summary of commit  
 
 Make contributing file with instructions on how to contribute.
 
