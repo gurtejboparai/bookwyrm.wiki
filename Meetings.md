@@ -233,7 +233,7 @@ Things discussed during the meeting:
 |Feb 24 2022| 5 PM CST | ~ Min
 
 ## Meeting Goals
-Jenkins CI Update
-Dev task review
-MongoDB update
-Class diagram review
+Jenkins CI Update  
+Dev task review  
+MongoDB update  
+Class diagram review  
