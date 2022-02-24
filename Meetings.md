@@ -230,10 +230,48 @@ Things discussed during the meeting:
 # Week 5 Thursday
 | Date | Start | Length 
 |---|---|---|
-|Feb 24 2022| 5 PM CST | ~ Min
+|Feb 24 2022| 5 PM CST | 60 Min
 
 ## Meeting Goals
 Jenkins CI Update  
 Dev task review  
 MongoDB update  
 Class diagram review  
+UI discussion
+Branching strategy (Naming convention)
+
+Jenkins is half setup, needs to implement pipeline.  
+Need to accounts for everyone. (being made right now)  
+
+Jenkins: http://35.183.21.29:8080/job/BookWyrm/1/  
+default pass: changeme  
+
+Class diagram review :  
+Explicit ID  
+Name of author on book  
+rename name to title for review  
+date on reviews and comments. (maybe on books as well)  
+
+Included features for this sprint:
+Reviews
+Anonymous posting
+( Ratings + comments )
+
+user/luke/#22
+branch off main, make change, pull back into main.
+
+git fetch
+git pull origin main
+[fix issues]
+open pull request 
+
+user/[username]/[issue num]
+
+#[issue num] summary of commit
+
+Make contributing file with instructions on how to contribute.
+
+
+
+
+
