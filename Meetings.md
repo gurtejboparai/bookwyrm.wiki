@@ -226,6 +226,14 @@ Things discussed during the meeting:
 - We will focus on posting anonymously with an account as a high priority.
 - Gurtej and Long tested the backend on their PCs.
 
+---
+# Week 5 Thursday
+| Date | Start | Length 
+|---|---|---|
+|Feb 24 2022| 5 PM CST | ~ Min
 
-
-
+## Meeting Goals
+Jenkins CI Update
+Dev task review
+MongoDB update
+Class diagram review
