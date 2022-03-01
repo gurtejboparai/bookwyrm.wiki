@@ -271,7 +271,15 @@ user/[username]/[issue num]
 
 Make contributing file with instructions on how to contribute.
 
+---
+# Week 6 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 1 2022| 6 PM CST | ~ Min
 
-
+## Meeting Goals
+Check in on DB progress.
+Check that everyone knows what they can do.
+Get estimations on when people will be able to get their section done.
 
 
