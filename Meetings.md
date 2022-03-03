@@ -275,11 +275,27 @@ Make contributing file with instructions on how to contribute.
 # Week 6 Tuesday
 | Date | Start | Length 
 |---|---|---|
-|Mar 1 2022| 6 PM CST | ~ Min
+|Mar 1 2022| 6 PM CST | 30 Min
 
 ## Meeting Goals  
 Check in on DB progress.  
 Check that everyone knows what they can do.  
 Get estimations on when people will be able to get their section done.  
 
+DB will have progress soon  
 
+---
+# Week 6 Thursday
+| Date | Start | Length 
+|---|---|---|
+|Mar 3 2022| 5 PM CST | 30 Min
+
+## Meeting Goals
+go over rubric
+Testing
+Go over github changes
+
+testing plan in google docs
+Issues for testing
+Jest for front end 
+testng (or jUnit)
