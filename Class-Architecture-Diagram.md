@@ -1,1 +1,1 @@
-![](https://github.com/louismacvux/bookwyrm/blob/main/img/Class%20Architecture.png)
+![](https://github.com/louismacvux/bookwyrm/blob/main/img/ClassArchitecture.jpg)
