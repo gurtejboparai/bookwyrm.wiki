@@ -14,3 +14,5 @@
 * However, if there are new changes pushed onto the remote branch after the initial PR is approved, a new PR must be created.
 ## Commit Messages
 * Commit messages need to be descriptive, saying clearly what changes were made.
+## Coding
+* Use camel case for naming variables and methods
