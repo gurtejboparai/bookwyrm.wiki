@@ -299,3 +299,17 @@ testing plan in google docs
 Issues for testing
 Jest for front end 
 testng (or jUnit)
+
+---
+# Week 7 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 8 2022| 6 PM CST | ~ Min
+
+## Meeting Goals
+Discuss features and user stories.
+Ensure that everything we want to do this sprint is covered by a user story.
+Create feature issues.
+Add estimates to user stories.
+
+I am thinking we should plan out the dev tasks on Thursday.
