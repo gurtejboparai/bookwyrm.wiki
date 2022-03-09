@@ -308,8 +308,9 @@ testng (or jUnit)
 
 ## Meeting Goals
 Discuss features and user stories.
-Ensure that everything we want to do this sprint is covered by a user story.
-Create feature issues.
-Add estimates to user stories.
+Ensure that everything we want to do this sprint is covered by a user story.  
+Create feature issues.  
+Add estimates to user stories.  
 
-I am thinking we should plan out the dev tasks on Thursday.
+I am thinking we should plan out the dev tasks on Thursday.  
+
