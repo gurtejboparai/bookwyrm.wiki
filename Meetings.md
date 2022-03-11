@@ -314,3 +314,12 @@ Add estimates to user stories.
 
 I am thinking we should plan out the dev tasks on Thursday.  
 
+---
+# Week 7 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 8 2022| 6 PM CST | 15 Min
+
+More work should be done for having 5 members. 
+Fully implement anonymity.
+(This is what I remember him saying, feel free to add if I missed anything)
