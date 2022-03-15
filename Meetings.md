@@ -332,3 +332,19 @@ Planning out dev tasks
 More work should be done for having 5 members. 
 Fully implement anonymity.
 (This is what I remember him saying, feel free to add if I missed anything)
+
+---
+# Week 8 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 15 2022| 6PM CST | 5 Min
+
+## Meeting goals
+Check in and advice if needed  
+Brief discussion about the seminar  
+
+Adding a new plugin to vue usually requires a .use call to be added to the main.js file  
+Proposed topics for the seminar was:  
+Developing an API,  
+Using someone elses API  
+(I feel like other teams might find this one more useful for things like personal projects and such) 
