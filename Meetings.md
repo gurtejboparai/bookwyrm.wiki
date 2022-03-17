@@ -348,3 +348,15 @@ Proposed topics for the seminar was:
 Developing an API,  
 Using someone elses API  
 (I feel like other teams might find this one more useful for things like personal projects and such) 
+
+---
+# Week 8 Thurs
+| Date | Start | Length 
+|---|---|---|
+|Mar 17 2022| 5PM CST | 10 Min
+
+## Meeting goals
+Check-in
+
+Presi 
+5pm Saturday
