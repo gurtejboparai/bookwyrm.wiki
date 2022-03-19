@@ -370,22 +370,22 @@ Presi
 ## Meeting goals
 Presentation topic 
 
-Learning framework
-- What resources to use
-- What people find useful by types of learners.
-- What resources to use based on experience level.
-- Our experience in learning.
-- videos might be over specific.
-- Videos could be outdated.
+Learning framework  
+- What resources to use  
+- What people find useful by types of learners.  
+- What resources to use based on experience level.  
+- Our experience in learning.  
+- videos might be over specific.  
+- Videos could be outdated.  
 
-Our tech stack, 
-- Why we chose this: picking our stack. 
-  - 
-- Our difficulties learning frameworks. 
-  - Integrations between frameworks.
+Our tech stack,   
+- Why we chose this: picking our stack.   
+  -     
+- Our difficulties learning frameworks.   
+  - Integrations between frameworks.    
    - 
-  - Short crash course in each technology.
-   - Framework feature to talk about 
+  - Short crash course in each technology.  
+   - Framework feature to talk about   
    - 
 
 
