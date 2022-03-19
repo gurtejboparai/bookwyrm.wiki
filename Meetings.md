@@ -380,12 +380,13 @@ Learning framework
 
 Our tech stack, 
 - Why we chose this: picking our stack. 
-  -
+  - 
 - Our difficulties learning frameworks. 
   - Integrations between frameworks.
-   -
+   - 
   - Short crash course in each technology.
-   -  
+   - Framework feature to talk about 
+   - 
 
 
 
