@@ -360,3 +360,32 @@ Check-in
 
 Presi 
 5pm Saturday
+
+---
+# Week 8 Thurs
+| Date | Start | Length 
+|---|---|---|
+|Mar 17 2022| 5PM CST | 10 Min
+
+## Meeting goals
+Presentation topic 
+
+Learning framework
+- What resources to use
+- What people find useful by types of learners.
+- What resources to use based on experience level.
+- Our experience in learning.
+- videos might be over specific.
+- Videos could be outdated.
+
+Our tech stack, 
+- Why we chose this: picking our stack. 
+  -
+- Our difficulties learning frameworks. 
+  - Integrations between frameworks.
+   -
+  - Short crash course in each technology.
+   -  
+
+
+
