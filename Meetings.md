@@ -390,3 +390,12 @@ Our tech stack,
 
 
 
+# Week 9 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 22 2022| 6PM CST | 5 Min
+
+#goals
+Check in/standup 
+
+talked though everyone's current tasks and coordinated between people working on similar systems.
