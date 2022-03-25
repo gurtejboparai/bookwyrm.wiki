@@ -399,3 +399,13 @@ Our tech stack,
 Check in/standup 
 
 talked though everyone's current tasks and coordinated between people working on similar systems.
+
+# Week 9 Thurs
+| Date | Start | Length 
+|---|---|---|
+|Mar 24 2022| 5PM CST | 10 Min
+
+#goals
+Check in/standup 
+
+talked though everyone's current tasks and coordinated between people working on similar systems.
