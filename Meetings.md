@@ -395,7 +395,7 @@ Our tech stack,
 |---|---|---|
 |Mar 22 2022| 6PM CST | 5 Min
 
-#goals
+# goals
 Check in/standup 
 
 talked though everyone's current tasks and coordinated between people working on similar systems.
@@ -405,7 +405,7 @@ talked though everyone's current tasks and coordinated between people working on
 |---|---|---|
 |Mar 24 2022| 5PM CST | 10 Min
 
-#goals
+# goals
 Check in/standup 
 
 talked though everyone's current tasks and coordinated between people working on similar systems.
@@ -415,7 +415,7 @@ talked though everyone's current tasks and coordinated between people working on
 |---|---|---|
 |Mar 29 2022| 6PM CST | 40 Min
 
-#goals
+# goals
 Check in/standup 
 Review rubric
 
