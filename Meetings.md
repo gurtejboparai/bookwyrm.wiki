@@ -409,3 +409,16 @@ talked though everyone's current tasks and coordinated between people working on
 Check in/standup 
 
 talked though everyone's current tasks and coordinated between people working on similar systems.
+
+# Week 10 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Mar 29 2022| 6PM CST | 40 Min
+
+#goals
+Check in/standup 
+Review rubric
+
+talked though everyone's current tasks and coordinated between people working on similar systems.
+Some demos for different in-progress/completed systems were shown.
+We look to be on track for the rubric.  
