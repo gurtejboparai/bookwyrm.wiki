@@ -422,3 +422,13 @@ Review rubric
 talked though everyone's current tasks and coordinated between people working on similar systems.
 Some demos for different in-progress/completed systems were shown.
 We look to be on track for the rubric.  
+
+# Week 10 Thursday
+| Date | Start | Length 
+|---|---|---|
+|Mar 31 2022| 5PM CST | 20 Min
+
+# goals
+Check in/standup 
+
+talked though everyone's current tasks.
