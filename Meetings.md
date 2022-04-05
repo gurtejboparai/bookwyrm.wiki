@@ -432,3 +432,14 @@ We look to be on track for the rubric.
 Check in/standup 
 
 talked though everyone's current tasks.
+
+# Week 11 Tuesday
+| Date | Start | Length 
+|---|---|---|
+|Apr 5 2022| 6PM CST | ~ Min
+
+# goals  
+Sprint 4 prep  
+Project Presentation prep (Ideally recorded by next Thursday)
+
+
