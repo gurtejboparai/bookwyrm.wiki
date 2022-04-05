@@ -442,4 +442,7 @@ talked though everyone's current tasks.
 Sprint 4 prep  
 Project Presentation prep (Ideally recorded by next Thursday)
 
+![image](https://user-images.githubusercontent.com/41497984/161864451-2a80f77f-8494-4640-9e6b-8c48b2460697.png)
+![image](https://user-images.githubusercontent.com/41497984/161864493-6102e047-6e4f-4a1d-85e8-34a0da83a171.png)
+
 
