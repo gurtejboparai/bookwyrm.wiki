@@ -442,7 +442,6 @@ talked though everyone's current tasks.
 Sprint 4 prep  
 Project Presentation prep (Ideally recorded by next Thursday)
 
-
 For presentation, each team will give a ~13-minutes presentation to introduce their project to the class, including 2 minutes Q&A.  
 
 Covered in the presentation:  
@@ -453,6 +452,7 @@ Covered in the presentation:
 
 3) Discussion of the development process (6-7 minutes). You can choose a few of the following items to discuss, or something else you find interesting or relevant (avoid having overlap with your seminar presentation):  
 
+#### Suggestions:
 What was the overall architecture of your system?  
 How did the project change from your initial (iteration 0) vision or stories, or did it work out as predicted?  
 How is the system is tested?  
@@ -469,9 +469,23 @@ What did you learn about team or large project development? What will you start 
 Can you draw any conclusions from what you've done?  
 We will invite all other teams to evaluate the project.  
 
-Therefore, each team is required to fill an evaluation report (attached) for all other teams and submit it after the presentation.  
 
-Only one team member shall submit the slides and evaluation report.   
+#### Sprint 4
+Id verification
+Partial search   
+  Advanced search   
+Add genre to book creation  
+Homepage design + impl  
+ top rated book of genre (Carousel)  
+ newest book (Carousel)  
+Image attached to books.    
+- markdown/spoiler tags in textarea.    
 
-The evaluation is based on two aspects: 1) the project itself (e.g., how it is implemented and how impressive the system is, e.g., its "marketing value"); 2) presentation (e.g., quality of slides, presentation skill).  
+Sec testing -> input sanitization.  
+Load testing.  
+
+
+
+
+
 
