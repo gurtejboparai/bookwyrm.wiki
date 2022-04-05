@@ -436,7 +436,7 @@ talked though everyone's current tasks.
 # Week 11 Tuesday
 | Date | Start | Length 
 |---|---|---|
-|Apr 5 2022| 6PM CST | ~ Min
+|Apr 5 2022| 6PM CST | 25 Min
 
 # goals  
 Sprint 4 prep  
