@@ -442,7 +442,36 @@ talked though everyone's current tasks.
 Sprint 4 prep  
 Project Presentation prep (Ideally recorded by next Thursday)
 
-![image](https://user-images.githubusercontent.com/41497984/161864451-2a80f77f-8494-4640-9e6b-8c48b2460697.png)
-![image](https://user-images.githubusercontent.com/41497984/161864493-6102e047-6e4f-4a1d-85e8-34a0da83a171.png)
 
+For presentation, each team will give a ~13-minutes presentation to introduce their project to the class, including 2 minutes Q&A.  
+
+Covered in the presentation:  
+
+1) Quick recap of the project (~1 minutes)  
+
+2) Demo of the project (~5 minutes)  
+
+3) Discussion of the development process (6-7 minutes). You can choose a few of the following items to discuss, or something else you find interesting or relevant (avoid having overlap with your seminar presentation):  
+
+What was the overall architecture of your system?  
+How did the project change from your initial (iteration 0) vision or stories, or did it work out as predicted?  
+How is the system is tested?  
+What went right in the development process?  
+What went wrong in the development process?  
+What would you do differently, if you had the chance to start over?  
+How large is the project (number of methods, classes, etc)? How much of this is (roughly) devoted to each major system component? And any other quantifiables (e.g. if you have a record of hours spent on tasks).  
+What took the most time? The least? Any surprises?  
+Are there any particular design smells, or brilliant design decisions?  
+Are there any outstanding bugs?  
+Did any features work better than expected?  
+Are you using any technologies other than what was required (e.g. JMock, GUI builders, etc.)?  
+What did you learn about team or large project development? What will you start doing, keep doing, or stop doing next time?  
+Can you draw any conclusions from what you've done?  
+We will invite all other teams to evaluate the project.  
+
+Therefore, each team is required to fill an evaluation report (attached) for all other teams and submit it after the presentation.  
+
+Only one team member shall submit the slides and evaluation report.   
+
+The evaluation is based on two aspects: 1) the project itself (e.g., how it is implemented and how impressive the system is, e.g., its "marketing value"); 2) presentation (e.g., quality of slides, presentation skill).  
 
