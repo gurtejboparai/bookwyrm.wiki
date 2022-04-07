@@ -484,8 +484,13 @@ Image attached to books.
 Sec testing -> input sanitization.  
 Load testing.  
 
+# Week 11 Thurs
+| Date | Start | Length 
+|---|---|---|
+|Apr 7 2022| 5PM CST | 5 Min
 
+# Goals 
+Standup 
 
-
-
+Nothing to note yet.
 
