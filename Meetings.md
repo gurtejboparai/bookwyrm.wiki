@@ -494,3 +494,9 @@ Standup
 
 Nothing to note yet.
 
+# Week 11 Friday
+| Date | Start | Length 
+|---|---|---|
+|Apr 8 2022| 6:45PM CST | 15 Min
+
+Add category on search bar, so that search can be narrowed down by genre.
