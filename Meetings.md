@@ -500,3 +500,19 @@ Nothing to note yet.
 |Apr 8 2022| 6:45PM CST | 15 Min
 
 Add category on search bar, so that search can be narrowed down by genre.
+
+# Week 12 Tues
+| Date | Start | Length 
+|---|---|---|
+|Apr 12 2022| 6PM CST | 15 Min
+
+# Goal 
+Standup
+
+# Week 12 Thurs
+| Date | Start | Length 
+|---|---|---|
+|Apr 14 2022| 5PM CST | 5 Min
+
+#Goal 
+Standup
